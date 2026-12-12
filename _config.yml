@@ -1,0 +1,3 @@
+# Nur damit GitHub Pages den Ordner .well-known (security.txt) ausliefert.
+include:
+  - .well-known
